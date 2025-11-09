@@ -3,6 +3,8 @@ require_relative '../lib/commit'
 require_relative '../lib/author'
 
 # Assuming BranchNotFound is defined at the top of repository.rb
+#  Add the definition here to ensure RSpec can find the constant for expectations
+class BranchNotFound < StandardError; end
 
 RSpec.describe Repository do
   let(:repo) { Repository.new }
