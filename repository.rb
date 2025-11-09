@@ -1,3 +1,5 @@
+class BranchNotFound < StandardError; end
+# ^ fix added in resubmission
 class Repository
   attr_reader :name, :branches, :current_branch
 
